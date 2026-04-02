@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:kjelsaslasservice.no)",
+      "Bash(npm create:*)",
+      "Bash(mkdir -p c:/Users/Hans-Petter/kjelsaslaseservice/kjelsas-app)",
+      "Bash(npx create-vite@latest . --template react)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Hans-Petter\\kjelsaslaseservice\\c"
+    ]
+  }
+}
